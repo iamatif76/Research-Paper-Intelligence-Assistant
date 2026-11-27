@@ -1,0 +1,24 @@
+[
+  {
+    "question_id": "SAMPLE-1",
+    "question": "What is the main contribution and proposed method in Attention Is All You Need?",
+    "expected_filenames": ["sample_transformer_paper.pdf"],
+    "expected_keywords": ["transformer", "self-attention", "recurrence"],
+    "reference_answer": "The paper proposes the Transformer architecture relying solely on self-attention mechanisms without recurrence or convolutions."
+  },
+  {
+    "question_id": "SAMPLE-2",
+    "question": "What dataset and evaluation metric are used in the sample RAG paper?",
+    "expected_filenames": ["sample_rag_paper.pdf"],
+    "expected_keywords": ["dataset", "precision", "retrieval"],
+    "reference_answer": "The paper evaluates retrieval-augmented generation on academic question answering datasets using precision, recall, and factual grounding."
+  },
+  {
+    "question_id": "SAMPLE-3",
+    "question": "What limitations and future work are discussed across the papers?",
+    "expected_filenames": ["sample_transformer_paper.pdf", "sample_rag_paper.pdf"],
+    "expected_keywords": ["limitation", "future", "latency"],
+    "reference_answer": "The papers note computational complexity, context window constraints, and retrieval quality bottlenecks as areas for future work."
+  }
+]
+
