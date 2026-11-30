@@ -36,4 +36,9 @@ htmlcov/
 Thumbs.db
 .vscode/
 .idea/
+# Additional environment protection
+.env.*
+!.env.example
 
+# Streamlit secrets
+.streamlit/secrets.toml
